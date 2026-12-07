@@ -1,0 +1,9 @@
+# 本地/私有内容（绝不上仓库）
+.tmp/
+backups/
+__pycache__/
+*.pyc
+config.json            # 你填了真实表名的私有配置，只提交 config.example.json
+*.log
+.env
+.DS_Store
